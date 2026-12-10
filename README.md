@@ -1,16 +1,25 @@
-## Hi there 👋
+# Glen Watson
 
-<!--
-**TheBaldr/TheBaldr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build games, AI tools, and interactive projects. I enjoy taking an idea, figuring out how to make it work, and seeing someone use what I’ve built.
 
-Here are some ideas to get you started:
+As a producer and creator at Ugly Duckling Games, I published four games across Steam, iOS, and Android. On **Cupcake Battleaxe**, I served as producer and lead programmer, coordinating three engineers and five artists through its Steam release.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current projects
+
+- **JaxAI Studio:** An AI VTuber program for streaming.
+- **BaldrAI:** A conversational AI bot with voice interaction through Discord.
+- **Untitled game:** Prototype completed; developing a greybox build toward alpha.
+
+### Tools I work with
+
+**Game development:** Unity, Godot 4, C#
+
+**Programming:** Python, JavaScript, Java, SQL
+
+**Other tools:** Git, Adobe Premiere Pro, Photoshop, ElevenLabs
+
+### Beyond development
+
+I led iD Tech’s flagship Game Design and Development Academy at **Harvard University**, managing 12 staff members and approximately 60 participants per session.
+
+I also produce VideoBooks for Kids, reaching **over a million viewers**, and wrote and published the **Echoes of the Silent Sky** trilogy in less than 18 months.
